@@ -11,7 +11,7 @@ This portfolio is a self-contained static website. It does not require a framewo
 5. Select the `main` branch and the `/(root)` folder, then click **Save**.
 6. Wait ~30–60 seconds for the deployment to finish. Your site will be live at `https://mushfiq004-aust.github.io/Portfolio/`.
 
-## Updating Your Resume PDF Anytime
+## Included Resume PDF
 
-- The latest resume (`Mushfiqur_Rahman_Sajid_2.pdf`) is already embedded inside `index.html`, so **Download resume ↓** works immediately with zero extra files.
-- Whenever you want to swap in a newer PDF later without editing `index.html`, simply upload your PDF to the repository root named `Mushfiqur_Rahman_Sajid_Resume.pdf` — the site automatically detects and serves it.
+- Your trimmed 1-page US Letter resume PDF (`Mushfiqur_Rahman_Sajid_3.pdf`, with all original Microsoft Word Calibri fonts and clickable links intact) is embedded directly inside `index.html`, so **Download resume ↓** downloads this exact file with zero extra files required.
+- Whenever you want to swap in a newer PDF later without editing `index.html`, upload your PDF to the repository root named `Mushfiqur_Rahman_Sajid_Resume.pdf` — the site automatically detects and serves it.
